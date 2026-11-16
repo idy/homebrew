@@ -1,9 +1,9 @@
 cask "tailsplit" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.9.8"
-  sha256 arm:   "d5f87aaed6ec92b43a040d7d40f2cc1e5650755742dff07e0bdf1bec42d7b77e",
-         intel: "b63cb59cf628a93866e491687c7f59505fa872a15936112887f36ac586c8970b"
+  version "0.9.9"
+  sha256 arm:   "2390487b767eb2d167fdf36ea6ac69b15a1152f27d0f251b41bbaf1dfb232581",
+         intel: "d55db83bfe68e18b710fbbcaf7f61b4b55d8679f81f50c07cfa28e62d74b6f5d"
 
   url "https://github.com/idy/tailsplit/releases/download/v#{version}/TailSplit_#{version}_darwin_#{arch}.dmg"
   name "TailSplit"
